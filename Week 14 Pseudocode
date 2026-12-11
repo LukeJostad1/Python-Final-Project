@@ -1,0 +1,20 @@
+START
+
+CREATE an empty student database
+
+FOR each student:
+    INPUT Student ID
+    INPUT First Name
+    INPUT Last Name
+    INPUT Age
+    INPUT Grade Level
+    INPUT Email Address
+    INPUT GPA
+
+    STORE all 7 fields in the student database
+
+END FOR
+
+DISPLAY all student records
+
+END
