@@ -37,7 +37,7 @@ def edit_student():
     for student in students:
         if student["Student ID"] == student_id:
 
-            print("\nStudent found!")
+            print("\nStudent found")
 
             fields = list(student.keys())
 
