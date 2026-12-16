@@ -1,5 +1,3 @@
-
-
 students = []
 
 def add_student():
@@ -27,7 +25,7 @@ def display_students():
     print("\nSTUDENT DATABASE")
 
     for student in students:
-        print("\n")
+        print("\n-------------------------")
         for field, value in student.items():
             print(field + ":", value)
 
@@ -44,20 +42,23 @@ def edit_student():
             for i, field in enumerate(fields):
                 print(i + 1, field)
 
-            choice = int(input("\nSelect field to edit: "))
+            while True:
+                try:
+                    choice = int(input("\nSelect field to edit: "))
+                    if 1 <= choice <= len(fields):
+                        field = fields[choice - 1]
 
-            if 1 <= choice <= len(fields):
-                field = fields[choice - 1]
+                        new_value = input("Enter new information: ")
 
-                new_value = input("Enter new information: ")
+                        student[field] = new_value
 
-                student[field] = new_value
+                        print("\nStudent record is now updated")
 
-                print("\nStudent record is now updated")
-            else:
-                print("\nInvalid selection.")
-
-            return
+                        return
+                    else:
+                        print("\nInvalid selection, please select an integer between 1 and 7.")
+                except ValueError:
+                    print("\nInvalid selection, please select an integer between 1 and 7.")
 
     print("\nStudent not found.")
 
@@ -89,4 +90,3 @@ def main():
 
 
 main()
-
