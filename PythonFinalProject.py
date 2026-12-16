@@ -25,7 +25,7 @@ def display_students():
     print("\nSTUDENT DATABASE")
 
     for student in students:
-        print("\n-------------------------")
+        print("\n")
         for field, value in student.items():
             print(field + ":", value)
 
